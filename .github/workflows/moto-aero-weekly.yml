@@ -1,0 +1,36 @@
+name: Weekly Motorcycle Aero Report
+
+on:
+  schedule:
+    - cron: '0 1 * * 1'  # 每周一 9:00 UTC = 北京时间 17:00
+  workflow_dispatch:     # 支持手动触发
+
+jobs:
+  generate-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Generate Report
+        run: |
+          python scripts/run_moto_aero_report.py
+
+      - name: Upload Report Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: moto-aero-report
+          path: reports/
+          retention-days: 30
+
+      - name: Commit and Push Report
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add reports/
+          git commit -m "📊 Auto-update weekly report [skip ci]" || echo "No changes to commit"
+          git push

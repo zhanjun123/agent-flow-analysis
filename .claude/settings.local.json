@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python \"D:\\\\Agent_Flow_Analysis\\\\.claude\\\\skills\\\\calc-energy\\\\index.py\" \"风阻降低 5%，速度 70\")"
+    ],
+    "additionalDirectories": ["D:/Agent_Flow_Analysis"]
+  }
+}

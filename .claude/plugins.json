@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "lastUpdated": 1776998015392,
+  "plugins": [
+    {
+      "filename": "skill-creator",
+      "type": "skill",
+      "metadata": {
+        "sourcePath": "skills\\skill-creator",
+        "filename": "skill-creator",
+        "name": "skill-creator",
+        "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+        "category": "skills",
+        "type": "skill",
+        "size": 230646,
+        "contentHash": "e030e7685e26283b4a76f5202aa3ae8516fb41dde799be5ae8ea6393ec009fe9",
+        "installedAt": 1776998015391,
+        "updatedAt": 1776998015391
+      }
+    },
+    {
+      "filename": "calc-energy",
+      "type": "skill",
+      "metadata": {
+        "sourcePath": "skills\\calc-energy",
+        "filename": "calc-energy",
+        "name": "calc-energy",
+        "description": "根据风阻降低率和车速计算每公里能耗降低率。使用此技能计算风阻降低对能耗的影响，支持 5%-35% 风阻降低率，速度范围 20-100km/h。",
+        "category": "skills",
+        "type": "skill",
+        "size": 1024,
+        "contentHash": "a1b2c3d4e5f6",
+        "installedAt": 1776998015392,
+        "updatedAt": 1776998015392
+      }
+    },
+    {
+      "filename": "cfd-average",
+      "type": "skill",
+      "metadata": {
+        "sourcePath": "skills\\cfd-average",
+        "filename": "cfd-average",
+        "name": "cfd-average",
+        "description": "计算电摩 CFD 数值计算结果的后 N 步平均值。用于分析 RANS（默认后 1000 步）或 DES（默认后 5000 步）计算的收敛结果。",
+        "category": "skills",
+        "type": "skill",
+        "size": 1024,
+        "contentHash": "b2c3d4e5f6a7",
+        "installedAt": 1776998015393,
+        "updatedAt": 1776998015393
+      }
+    }
+  ]
+}

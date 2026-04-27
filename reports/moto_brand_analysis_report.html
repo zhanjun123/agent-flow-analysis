@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>摩托车品牌气动性能与续航/极速竞品分析报告</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #333; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; }
+        .container { max-width: 1400px; margin: 0 auto; background: white; border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); overflow: hidden; }
+        .header { background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); color: white; padding: 40px; text-align: center; }
+        .header h1 { font-size: 2.5em; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        .header p { font-size: 1.2em; opacity: 0.9; }
+        .content { padding: 40px; }
+        .section { margin-bottom: 50px; }
+        .section-title { font-size: 2em; color: #1e3c72; border-bottom: 4px solid #667eea; padding-bottom: 10px; margin-bottom: 30px; }
+        .subsection-title { font-size: 1.5em; color: #2a5298; margin: 30px 0 20px 0; padding-left: 15px; border-left: 5px solid #667eea; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; }
+        th { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 15px; text-align: center; font-weight: bold; }
+        td { padding: 12px 15px; text-align: center; border-bottom: 1px solid #eee; }
+        tr:nth-child(even) { background-color: #f8f9fa; }
+        tr:hover { background-color: #e8f4f8; }
+        .highlight { background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%); padding: 5px 10px; border-radius: 5px; font-weight: bold; }
+        .card { background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); border-radius: 15px; padding: 25px; margin: 20px 0; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .card h3 { color: #1e3c72; margin-bottom: 15px; font-size: 1.3em; }
+        .card ul { list-style: none; padding-left: 0; }
+        .card li { padding: 8px 0; padding-left: 25px; position: relative; }
+        .card li:before { content: "✓"; position: absolute; left: 0; color: #667eea; font-weight: bold; }
+        .metric-box { display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px 30px; border-radius: 15px; margin: 10px; text-align: center; box-shadow: 0 5px 15px rgba(102,126,234,0.4); }
+        .metric-value { font-size: 2em; font-weight: bold; display: block; }
+        .metric-label { font-size: 0.9em; opacity: 0.9; }
+        .formula { background: #1e1e1e; color: #50fa7b; padding: 20px; border-radius: 10px; font-family: 'Courier New', monospace; font-size: 1.1em; margin: 15px 0; }
+        .footer { background: #1e3c72; color: white; text-align: center; padding: 30px; }
+        .rank { font-size: 1.5em; font-weight: bold; padding: 5px 15px; border-radius: 10px; color: white; }
+        .rank-1 { background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%); }
+        .rank-2 { background: linear-gradient(135deg, #c0c0c0 0%, #e6e6e6 100%); }
+        .rank-3 { background: linear-gradient(135deg, #cd7f32 0%, #e8a87c 100%); }
+        .tag { display: inline-block; background: #667eea; color: white; padding: 5px 10px; border-radius: 15px; font-size: 0.85em; margin: 2px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏍️ 摩托车品牌竞品分析报告</h1>
+            <p>2026 年度数据 | 涵盖燃油摩托与电动摩托车</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">续航 · 极速 · 风阻 · 气动优化 · 风洞测试</p>
+        </div>
+
+        <div class="content">
+            <!-- 一、电摩核心性能参数 -->
+            <div class="section">
+                <h2 class="section-title">📊 一、电摩核心性能参数总览</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>品牌/车型</th>
+                            <th>极速</th>
+                            <th>续航（实际）</th>
+                            <th>电机功率</th>
+                            <th>电池容量</th>
+                            <th>风阻优化</th>
+                            <th>能耗</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>雅迪 KEMPER 肯珀</strong></td><td><span class="highlight">160km/h</span></td><td>110km</td><td>40kW</td><td>72V38Ah 石墨烯</td><td>空气动力学效率 +18%</td><td>-</td></tr>
+                        <tr><td><strong>雅迪 A7 Ultra</strong></td><td>110km/h</td><td>110km</td><td>4.5kW</td><td>72V38Ah 石墨烯</td><td>-</td><td>1.2kWh/100km</td></tr>
+                        <tr><td><strong>雅迪 冠能白鲨 II 90S</strong></td><td>55km/h</td><td>120km</td><td>3.1kW</td><td>72V33Ah 钠电池</td><td>-</td><td>-</td></tr>
+                        <tr><td><strong>极核 AE8S+</strong></td><td>110km/h</td><td>120km</td><td>7kW</td><td>72V32Ah</td><td>赛车流体设计</td><td>-</td></tr>
+                        <tr><td><strong>极核 AE7</strong></td><td>130km/h</td><td><span class="highlight">190km(双电)</span></td><td>9.2kW</td><td>双并联</td><td>-</td><td>-</td></tr>
+                        <tr><td><strong>极核 AE4 Max</strong></td><td>70km/h</td><td>70-80km</td><td>3.5kW</td><td>72V32Ah</td><td>摩托车级车架</td><td>-</td></tr>
+                        <tr><td><strong>九号 E300P MK2</strong></td><td><span class="highlight">135km/h</span></td><td>125km</td><td>29kW</td><td>72V28Ah×3</td><td>翼片设计</td><td>-</td></tr>
+                        <tr><td><strong>九号 M5 200</strong></td><td><span class="highlight">120km/h</span></td><td><span class="highlight">185-195km</span></td><td>16kW</td><td>72V90Ah</td><td>智能空气动力学</td><td>-</td></tr>
+                        <tr><td><strong>九号 M5 100/125</strong></td><td>68-70km/h</td><td>120km(双电)</td><td>1.5kW</td><td>72V32Ah</td><td>-</td><td>-</td></tr>
+                        <tr><td><strong>小牛 NX Hyper</strong></td><td><span class="highlight">135km/h</span></td><td><span class="highlight">178km</span></td><td>29kW</td><td>72V28Ah×3</td><td>-</td><td>1.0kWh/100km</td></tr>
+                        <tr><td><strong>小牛 FX Pro</strong></td><td>80km/h</td><td>110km</td><td>4.32kW</td><td>72V42Ah</td><td>-</td><td>1.3kWh/100km</td></tr>
+                        <tr><td><strong>台铃 王者快充版</strong></td><td>95km/h</td><td>200km</td><td>8.3kW</td><td>72V90Ah</td><td>-</td><td>-</td></tr>
+                        <tr><td><strong>台铃 火眼机甲·王者</strong></td><td>90km/h</td><td>200km</td><td>8.3kW</td><td>72V90Ah</td><td>-</td><td>-</td></tr>
+                        <tr><td><strong>金箭 零界 1250 Ultra</strong></td><td><span class="highlight">135km/h</span></td><td><span class="highlight">200-300km</span></td><td>17.6kW</td><td>88V110Ah</td><td>-</td><td>-</td></tr>
+                        <tr><td><strong>锋鸟 F280C MAX</strong></td><td>110km/h</td><td><span class="highlight">300km+</span></td><td>16kW</td><td>74V150Ah</td><td>-</td><td>-</td></tr>
+                        <tr><td><strong>森蓝 Q2 氧 2026 款</strong></td><td>52km/h</td><td>-</td><td>1.5kW</td><td>-</td><td>摩托级车架</td><td>-</td></tr>
+                        <tr><td><strong>五羊 NWT150</strong></td><td>80km/h+</td><td>150km</td><td>9kW</td><td>72V35Ah</td><td>风阻 0.32Cd</td><td>2.2L/100km</td></tr>
+                        <tr><td><strong>首驱 暴风者 X 二代</strong></td><td><span class="highlight" style="background:#ff4757">369km/h</span></td><td>300km+</td><td>200kW</td><td>400V 半固态</td><td>AI+ 风洞优化</td><td>-</td></tr>
+                        <tr><td><strong>极酷 ES150</strong></td><td><span class="highlight">151km/h</span></td><td>300km+</td><td>36kW</td><td>72V160Ah</td><td>超级底盘</td><td>-</td></tr>
+                        <tr><td><strong>Senmenti 0</strong></td><td>-</td><td>300km</td><td>-</td><td>16.9kWh</td><td>汽车级快充</td><td>-</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 二、燃油摩托车风阻系数 -->
+            <div class="section">
+                <h2 class="section-title">🏍️ 二、燃油摩托车风阻系数对比</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>品牌/车型</th>
+                            <th>风阻系数 (Cd)</th>
+                            <th>极速</th>
+                            <th>下压力</th>
+                            <th>风噪优化</th>
+                            <th>备注</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>五羊本田 NWT150</strong></td><td><span class="highlight">0.32</span></td><td>80km/h+</td><td>-</td><td>65dB(-15%)</td><td>风洞测试优化 20%，国内首次</td></tr>
+                        <tr><td><strong>QJ 赛 800RS</strong></td><td><span class="highlight">0.2688</span></td><td>220km/h</td><td>27kg@180km/h</td><td>-</td><td>佩鲁贾大学风洞，从 0.3046 降至 0.2688</td></tr>
+                        <tr><td><strong>春风 450SR</strong></td><td>~0.38</td><td>180km/h</td><td>-</td><td>-</td><td>国内首个风洞测试</td></tr>
+                        <tr><td><strong>升仕 150X 2026</strong></td><td>~0.35</td><td>131km/h</td><td>-</td><td>-</td><td>续航 500km+</td></tr>
+                        <tr><td><strong>贝纳利 飓风 402</strong></td><td>~0.40</td><td>180km/h</td><td>-</td><td>-</td><td>无定风翼设计</td></tr>
+                        <tr><td><strong>QJ 赛 600</strong></td><td>~0.38</td><td>210km/h</td><td>27kg@180km/h</td><td>-</td><td>风洞优化套件</td></tr>
+                        <tr><td><strong>长城灵魂摩托</strong></td><td>-</td><td>-</td><td>-</td><td>-</td><td>250km/h 风洞测试</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 三、风阻系数行业标准 -->
+            <div class="section">
+                <h3 class="subsection-title">📏 风阻系数 (Cd) 摩托车行业标准</h3>
+                <table>
+                    <thead>
+                        <tr><th>级别</th><th>风阻系数</th><th>说明</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="rank rank-1">1 优秀</span></td><td>&lt;0.30</td><td>赛车/超高速电摩级别</td></tr>
+                        <tr><td><span class="rank rank-2">2 良好</span></td><td>0.30-0.35</td><td>主流仿赛/运动踏板</td></tr>
+                        <tr><td><span class="rank rank-3">3 一般</span></td><td>0.35-0.45</td><td>普通摩托车</td></tr>
+                        <tr><td>高</td><td>&gt;0.45</td><td>越野/复古/无整流罩</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 四、各品牌风洞优化成果 -->
+            <div class="section">
+                <h3 class="subsection-title">🌬️ 各品牌风洞优化成果</h3>
+
+                <div class="card">
+                    <h3><strong>QJMOTOR 赛 800RS</strong> <span class="tag">行业标杆</span></h3>
+                    <ul>
+                        <li><strong>风洞合作</strong>：意大利佩鲁贾大学风洞实验室</li>
+                        <li><strong>风阻系数</strong>：从 0.3046 → 0.2688（降低 11.7%）</li>
+                        <li><strong>极速提升</strong>：12km/h</li>
+                        <li><strong>测试数据</strong>：45 小时风洞测试 +260 次仿真计算 +40+ 气动布局升级</li>
+                        <li><strong>气动设计</strong>：前挡泥造型优化、定风翼紧贴车身、保障高速弯中稳定性</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><strong>春风 450SR</strong> <span class="tag">国内先河</span></h3>
+                    <ul>
+                        <li><strong>风洞合作</strong>：上海地面交通工具风洞中心</li>
+                        <li>开启国内摩托车风洞测试先河</li>
+                        <li>通过风洞测试数据优化整流罩设计</li>
+                        <li>提升行驶稳定性与操控性</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><strong>五羊本田 NWT150</strong> <span class="tag">踏板风洞</span></h3>
+                    <ul>
+                        <li><strong>风阻系数</strong>：0.32Cd，较同级优化 20%</li>
+                        <li><strong>风噪水平</strong>：65dB（下降 15%）</li>
+                        <li><strong>燃油经济性</strong>：百公里油耗 2.2L（节省约 10%）</li>
+                        <li><strong>高速稳定性</strong>：80km/h 时车身横向摆动降低 35%</li>
+                        <li><strong>测试条件</strong>：200km/h 风速模拟 + 数百小时风洞测试</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><strong>长城灵魂摩托</strong> <span class="tag">豪华品牌</span></h3>
+                    <ul>
+                        <li><strong>风洞合作</strong>：长城汽车哈弗技术中心环境风洞试验室</li>
+                        <li><strong>最高风速</strong>：250km/h</li>
+                        <li><strong>温度范围</strong>：-40°C 至 60°C</li>
+                        <li><strong>湿度条件</strong>：5% 至 95%RH</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 五、电摩续航实测数据 -->
+            <div class="section">
+                <h2 class="section-title">🔋 五、电摩续航实测数据</h2>
+                <table>
+                    <thead>
+                        <tr><th>品牌/车型</th><th>官方续航</th><th>实际续航</th><th>测试条件</th><th>充电速度</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>雅迪 A7 Ultra</strong></td><td>120km</td><td>110km</td><td>30-40km/h 城市骑行</td><td>-</td></tr>
+                        <tr><td><strong>雅迪 冠能白鲨 II 90S</strong></td><td>120km</td><td>100-120km</td><td>钠电池</td><td>-</td></tr>
+                        <tr><td><strong>雅迪 冠能 S9MAX</strong></td><td>166.9km</td><td>120-130km</td><td>25km/h 匀速轻载</td><td>-</td></tr>
+                        <tr><td><strong>台铃 王者快充版</strong></td><td>200km</td><td>180km</td><td>高配版 72V90Ah</td><td>15 分钟 80%</td></tr>
+                        <tr><td><strong>小牛 FX Pro</strong></td><td>110km</td><td>80km</td><td>日常通勤</td><td>-</td></tr>
+                        <tr><td><strong>小牛 FX Pro（低温）</strong></td><td>110km</td><td>60km</td><td>-10℃低温环境</td><td>-</td></tr>
+                        <tr><td><strong>九号 M5 200</strong></td><td>185km</td><td>185-195km</td><td>CLTC 标准</td><td>20A/90A 快充</td></tr>
+                        <tr><td><strong>极核 AE7</strong></td><td>190km</td><td>170km</td><td>双电并联</td><td>-</td></tr>
+                        <tr><td><strong>首驱 暴风者 X</strong></td><td>300km+</td><td>300km+</td><td>综合工况（155km/h 极速测试后）</td><td>-</td></tr>
+                        <tr><td><strong>锋鸟 F280C MAX</strong></td><td>300km+</td><td>280km+</td><td>74V150Ah 超大电池</td><td>-</td></tr>
+                        <tr><td><strong>金箭 零界 1250 Ultra</strong></td><td>200-300km</td><td>200-280km</td><td>88V110Ah</td><td>10 分钟 100km</td></tr>
+                        <tr><td><strong>Senmenti 0</strong></td><td>300km</td><td>280km</td><td>16.9kWh</td><td>12 分钟 100km</td></tr>
+                        <tr><td><strong>台铃（漠河测试）</strong></td><td>115km</td><td>110km+</td><td>零下 20℃极寒环境</td><td>15 分钟 80%</td></tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">🎯 续航达成率分析</h3>
+                <table>
+                    <thead>
+                        <tr><th>品牌</th><th>理想续航</th><th>实际续航</th><th>达成率</th><th>备注</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>雅迪</strong></td><td>166.9km(25km/h)</td><td>120km(30-40km/h)</td><td><span class="highlight">72%</span></td><td>正常骑行环境</td></tr>
+                        <tr><td><strong>九号 M5 200</strong></td><td>195km</td><td>185km</td><td><span class="highlight">95%</span></td><td>CLTC 标准</td></tr>
+                        <tr><td><strong>锋鸟 F280C MAX</strong></td><td>300km+</td><td>280km+</td><td><span class="highlight">93%</span></td><td>150Ah 超大电池</td></tr>
+                        <tr><td><strong>台铃（钠电池）</strong></td><td>115km(极寒)</td><td>110km+</td><td><span class="highlight">95%+</span></td><td>零下 20℃环境</td></tr>
+                        <tr><td><strong>金箭 零界 1250 Ultra</strong></td><td>300km</td><td>280km</td><td><span class="highlight">93%</span></td><td>88V 高压平台</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 六、风噪与声学性能分析 -->
+            <div class="section">
+                <h2 class="section-title">🔊 六、风噪与声学性能分析</h2>
+                <table>
+                    <thead>
+                        <tr><th>品牌/车型</th><th>风噪水平</th><th>优化措施</th><th>备注</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>五羊本田 NWT150</strong></td><td><span class="highlight">65dB</span></td><td>风洞测试优化 + 流线型设计</td><td>较优化前下降 15%</td></tr>
+                        <tr><td><strong>春风 675NK</strong></td><td>低频噪音问题</td><td>排气内腔谐振设计控制在 98dB 以内</td><td>部分用户反馈 3000-4000 转低频噪音</td></tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">🎵 摩托车噪音主要来源（ASQ 测试分析）</h3>
+                <table>
+                    <thead><tr><th>噪声源</th><th>贡献比例</th><th>频率范围</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>进气噪声</strong></td><td><span class="highlight">60%</span></td><td>80-400Hz</td></tr>
+                        <tr><td><strong>排气噪声</strong></td><td><span class="highlight">40%</span></td><td>0-500Hz</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 七、空气动力学优化技术 -->
+            <div class="section">
+                <h2 class="section-title">⚙️ 七、空气动力学优化技术详解</h2>
+
+                <h3 class="subsection-title">电摩气动优化方案</h3>
+                <table>
+                    <thead>
+                        <tr><th>优化方式</th><th>代表品牌</th><th>效果</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>整体流线型外观</strong></td><td>QJ 赛 800RS、极核 AE4</td><td>风阻降低 11-23%</td></tr>
+                        <tr><td><strong>定风翼/空气动力套件</strong></td><td>QJ 赛系列、九号 MMAX2</td><td>高速下压力增强</td></tr>
+                        <tr><td><strong>主动进气格栅 (AGS)</strong></td><td>多品牌</td><td>风阻降低 0.023Cd</td></tr>
+                        <tr><td><strong>低风阻轮辋设计</strong></td><td>多品牌</td><td>风阻降低 0.013Cd</td></tr>
+                        <tr><td><strong>导风侧护板</strong></td><td>多品牌</td><td>风阻降低 0.007Cd</td></tr>
+                        <tr><td><strong>气动流线鸭尾</strong></td><td>多品牌</td><td>风阻降低 0.002Cd</td></tr>
+                        <tr><td><strong>导风后护板</strong></td><td>多品牌</td><td>风阻降低 0.015Cd</td></tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">📈 风阻系数累积优化案例</h3>
+                <table>
+                    <thead><tr><th>优化组件</th><th>风阻降低</th><th>续航增加</th></tr></thead>
+                    <tbody>
+                        <tr><td>主动式进气格栅</td><td>0.023Cd</td><td>+15.6km</td></tr>
+                        <tr><td>导风后护板</td><td>0.015Cd</td><td>+10.2km</td></tr>
+                        <tr><td>低风阻弧形气坝</td><td>0.013Cd</td><td>+8.8km</td></tr>
+                        <tr><td>低风阻轮辋</td><td>0.013Cd</td><td>+8.8km</td></tr>
+                        <tr><td>前保流风设计</td><td>0.010Cd</td><td>+6.8km</td></tr>
+                        <tr><td>导风侧护板</td><td>0.007Cd</td><td>+4.7km</td></tr>
+                        <tr><td>气动流线鸭尾</td><td>0.002Cd</td><td>+1.4km</td></tr>
+                        <tr><td><strong>累计</strong></td><td><strong>0.085Cd</strong></td><td><strong>+57.7km</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 八、极速表现分析 -->
+            <div class="section">
+                <h2 class="section-title">🚀 八、极速表现分析</h2>
+
+                <h3 class="subsection-title">电摩极速排行榜</h3>
+                <table>
+                    <thead>
+                        <tr><th>排名</th><th>品牌/车型</th><th>极速</th><th>电机功率</th><th>0-50km/h</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="rank rank-1">1</span></td><td><strong>暴风者 X 二代</strong></td><td><span class="highlight">369km/h</span></td><td>200kW</td><td>1.9s</td></tr>
+                        <tr><td><span class="rank rank-2">2</span></td><td><strong>雅迪 KEMPER 肯珀</strong></td><td><span class="highlight">160km/h</span></td><td>40kW</td><td>4.9s(0-100)</td></tr>
+                        <tr><td><span class="rank rank-3">3</span></td><td><strong>极酷 ES150</strong></td><td><span class="highlight">151km/h</span></td><td>36kW</td><td>-</td></tr>
+                        <tr><td>4</td><td><strong>九号 E300P MK2</strong></td><td><span class="highlight">135km/h</span></td><td>29kW</td><td>-</td></tr>
+                        <tr><td>5</td><td><strong>小牛 NX Hyper</strong></td><td><span class="highlight">135km/h</span></td><td>29kW</td><td>-</td></tr>
+                        <tr><td>6</td><td><strong>金箭 零界 1250 Ultra</strong></td><td><span class="highlight">135km/h</span></td><td>17.6kW</td><td>-</td></tr>
+                        <tr><td>7</td><td><strong>极核 AE7</strong></td><td><span class="highlight">130km/h</span></td><td>9.2kW</td><td>4s</td></tr>
+                        <tr><td>8</td><td><strong>九号 M5 200</strong></td><td><span class="highlight">120km/h</span></td><td>16kW</td><td>-</td></tr>
+                        <tr><td>9</td><td><strong>锋鸟 F280C MAX</strong></td><td>110km/h</td><td>16kW</td><td>-</td></tr>
+                        <tr><td>10</td><td><strong>雅迪 A7 Ultra</strong></td><td>110km/h</td><td>4.5kW</td><td>8.3s(100m)</td></tr>
+                        <tr><td>11</td><td><strong>极核 AE8S+</strong></td><td>110km/h</td><td>7kW</td><td>-</td></tr>
+                        <tr><td>12</td><td><strong>极核 AE4 Max</strong></td><td>70km/h</td><td>3.5kW</td><td>7s</td></tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">燃油摩托车极速参考</h3>
+                <table>
+                    <thead><tr><th>品牌/车型</th><th>极速</th><th>发动机</th><th>功率</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>QJ 赛 800RS</strong></td><td><span class="highlight">220km/h</span></td><td>800cc 四缸</td><td>100kW+</td></tr>
+                        <tr><td><strong>QJ 赛 600</strong></td><td><span class="highlight">210km/h</span></td><td>600cc 四缸</td><td>75kW</td></tr>
+                        <tr><td><strong>贝纳利 飓风 402</strong></td><td>180km/h</td><td>400cc 双缸</td><td>42kW</td></tr>
+                        <tr><td><strong>春风 450SR</strong></td><td>180km/h</td><td>449cc 双缸</td><td>37kW</td></tr>
+                        <tr><td><strong>升仕 150X</strong></td><td>131km/h</td><td>149.5cc 水冷四气门</td><td>13.2kW</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 九、气动性能优化对续航的影响 -->
+            <div class="section">
+                <h2 class="section-title">📐 九、气动性能优化对续航的影响</h2>
+
+                <h3 class="subsection-title">风阻系数与能耗关系</h3>
+                <div class="formula">
+                    风阻力 Fd = 0.5 × ρ × Cd × A × v²
+
+                    <br><br>
+                    <strong>关键结论：</strong>
+                    <br>
+                    • 风阻系数每降低 0.01Cd，续航可增加约 6.8km
+                    <br>
+                    • 风阻系数降低 10%，能耗降低约 5-8%
+                    <br>
+                    • 高速行驶时（&gt;80km/h），风阻占总阻力 70% 以上
+                </div>
+
+                <h3 class="subsection-title">各品牌气动优化成果对比</h3>
+                <table>
+                    <thead><tr><th>品牌</th><th>风阻降低</th><th>续航提升</th><th>能耗降低</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>QJ 赛 800RS</strong></td><td><span class="highlight">11.7%</span></td><td>-</td><td>-</td></tr>
+                        <tr><td><strong>五羊本田 NWT150</strong></td><td><span class="highlight">20%</span></td><td><span class="highlight">10%</span></td><td>-</td></tr>
+                        <tr><td><strong>春风 450SR</strong></td><td><span class="highlight">10%</span></td><td>-</td><td>-</td></tr>
+                        <tr><td><strong>长城灵魂摩托</strong></td><td>-</td><td>-</td><td>-</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 十、风洞技术应用普及 -->
+            <div class="section">
+                <h2 class="section-title">🏭 十、风洞技术应用普及情况</h2>
+                <table>
+                    <thead>
+                        <tr><th>品牌</th><th>风洞合作方</th><th>测试时长</th><th>优化成果</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>QJ 赛 800RS</strong></td><td>意大利佩鲁贾大学</td><td>45 小时</td><td>风阻降低 11.7%</td></tr>
+                        <tr><td><strong>春风 450SR</strong></td><td>上海地面交通工具风洞中心</td><td>-</td><td>国内首个</td></tr>
+                        <tr><td><strong>五羊本田 NWT150</strong></td><td>广汽风洞实验室</td><td>数百小时</td><td>风阻降低 20%</td></tr>
+                        <tr><td><strong>长城灵魂摩托</strong></td><td>长城哈弗技术中心</td><td>-</td><td>250km/h 风洞测试</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 十一、技术趋势总结 -->
+            <div class="section">
+                <h2 class="section-title">🎯 十一、技术趋势总结</h2>
+
+                <h3 class="subsection-title">关键技术突破</h3>
+                <table>
+                    <thead><tr><th>技术方向</th><th>代表品牌</th><th>技术亮点</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>半固态电池</strong></td><td>首驱、Senmenti</td><td>能量密度提升，续航突破 300km</td></tr>
+                        <tr><td><strong>风洞优化</strong></td><td>QJ、春风、五羊</td><td>从经验驱动转向科学驱动</td></tr>
+                        <tr><td><strong>钠电池技术</strong></td><td>台铃、雅迪</td><td>低温性能优异，零下 20℃续航 95%+</td></tr>
+                        <tr><td><strong>TCS+ABS</strong></td><td>九号、极核</td><td>高速稳定性提升</td></tr>
+                        <tr><td><strong>快充技术</strong></td><td>金箭、台铃、雅迪</td><td>10-15 分钟充电 100km 续航</td></tr>
+                        <tr><td><strong>高压平台</strong></td><td>金箭 88V、锋鸟 74V</td><td>88V110Ah/74V150Ah 超大电池</td></tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">核心性能指标概览</h3>
+                <div>
+                    <div class="metric-box"><span class="metric-value">369km/h</span><span class="metric-label">最高极速<br>（暴风者 X 二代）</span></div>
+                    <div class="metric-box"><span class="metric-value">300km+</span><span class="metric-label">最长续航<br>（锋鸟/首驱）</span></div>
+                    <div class="metric-box"><span class="metric-value">0.2688</span><span class="metric-label">最低风阻系数<br>（QJ 赛 800RS）</span></div>
+                    <div class="metric-box"><span class="metric-value">200kW</span><span class="metric-label">最高功率<br>（暴风者 X 二代）</span></div>
+                    <div class="metric-box"><span class="metric-value">10min</span><span class="metric-label">最快充电<br>（金箭零界 1250 Ultra）</span></div>
+                </div>
+            </div>
+
+            <!-- 十二、市场竞争格局 -->
+            <div class="section">
+                <h2 class="section-title">💼 十二、市场竞争格局</h2>
+
+                <h3 class="subsection-title">2026 年电摩市场三大阵营</h3>
+                <table>
+                    <thead><tr><th>阵营</th><th>品牌</th><th>定位</th><th>核心优势</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>智能阵营</strong></td><td>九号</td><td>高端智能电摩</td><td>RideyFun 智驾系统、ALC 光幕大灯</td></tr>
+                        <tr><td><strong>续航阵营</strong></td><td>雅迪、台铃、锋鸟</td><td>长续航实用电摩</td><td>钠电池/TTFAR/超大电池、200km+ 续航</td></tr>
+                        <tr><td><strong>性能阵营</strong></td><td>极核、金箭、首驱</td><td>高性能电摩</td><td>中置电机、135km/h+ 极速</td></tr>
+                        <tr><td><strong>品质阵营</strong></td><td>极核、森蓝、五羊</td><td>摩托车级品质</td><td>摩托级车架、焊接标准、底盘调校</td></tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">📉 "电切油"趋势</h3>
+                <table>
+                    <thead><tr><th>指标</th><th>数据</th><th>备注</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>电摩占比</strong></td><td><span class="highlight">75%+</span></td><td>摩托车新品申报量（2026 年）</td></tr>
+                        <tr><td><strong>燃油摩托占比</strong></td><td><span class="highlight">&lt;25%</span></td><td>摩托车新品申报量（2026 年）</td></tr>
+                        <tr><td><strong>标杆车型</strong></td><td>金箭 零界 1250 Ultra</td><td>直接对标 250cc 燃油摩托车</td></tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">🏆 2026 年高性能电摩三巨头横评</h3>
+                <table>
+                    <thead><tr><th>车型</th><th>九号 M5200</th><th>锋鸟 F280C MAX</th><th>金箭 1250 ULTRA</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>电池</strong></td><td>72V 90AH</td><td><span class="highlight">74V 150AH</span></td><td><span class="highlight">88V 110AH</span></td></tr>
+                        <tr><td><strong>电机功率</strong></td><td>16KW</td><td>16KW</td><td><span class="highlight">17.6KW</span></td></tr>
+                        <tr><td><strong>极速</strong></td><td>110KM/H</td><td>110KM/H</td><td><span class="highlight">135KM/H</span></td></tr>
+                        <tr><td><strong>定位</strong></td><td>智能与品牌溢价</td><td>无敌的续航航母</td><td>纯粹的极速猛兽</td></tr>
+                        <tr><td><strong>适合用户</strong></td><td>品牌控/智能交互党</td><td>续航焦虑长途玩家</td><td>赛道/封闭路段速度狂人</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 十三、数据来源 -->
+            <div class="section">
+                <h2 class="section-title">📚 十三、数据来源</h2>
+                <div class="card">
+                    <ul>
+                        <li>各品牌官方发布数据</li>
+                        <li>第三方行业测试报告</li>
+                        <li>风洞实验室测试结果（广汽、上海地面交通工具、清华合肥院等）</li>
+                        <li>消费者实测数据</li>
+                        <li>学术论文与技术专利</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>报告生成日期：</strong>2026 年 4 月</p>
+            <p style="margin-top: 10px;">© 摩托车品牌竞品分析报告 | 仅供研究参考 | 数据来源：2025-2026 年度各品牌官方数据、行业测试报告</p>
+        </div>
+    </div>
+</body>
+</html>
